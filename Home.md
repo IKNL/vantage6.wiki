@@ -3,7 +3,7 @@
 ## Server installation (macOS / linux)
 ```bash
 # Modify as needed ;-)
-EXPORT INSTALL_DIR=/tmp
+export INSTALL_DIR=/tmp
 git clone https://github.com/mellesies/pytaskmanager.git
 cd pytaskmanager
 
@@ -31,8 +31,8 @@ ptm run server
 ## Client installation (macOS / linux)
 ```
 # Modify as needed ;-)
-EXPORT INSTALL_DIR=/tmp
-EDITOR=vi
+export INSTALL_DIR=/tmp
+export EDITOR=vi
 
 # Create a client instance in the directory $INSTALL_DIR/client
 cd $INSTALL_DIR
