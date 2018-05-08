@@ -1,10 +1,10 @@
 # Introduction
-Setting up the server consists of the following parts:
- * Preparing the installation directory and installing PyTaskManager
- * Installing the docker runtime environment
- * Setting up the registry
- * Getting certificates
- * Installing Apache2 (or another webserver that can proxy requests)
+This page explains how to setup a production server. This includes both PyTaskManager and a (private) docker registry. The process encompasses the following steps:
+ 1. Preparing the installation directory and installing PyTaskManager
+ 2. Installing the docker runtime environment
+ 3. Setting up the registry
+ 4. Getting certificates
+ 5. Installing Apache2 (or another webserver that can proxy requests)
 
 The following steps assume debian (stretch) or ubuntu (16.04) and need to be run with `sudo` or as `root`!
 
