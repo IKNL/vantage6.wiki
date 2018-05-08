@@ -1,7 +1,6 @@
-# Installing PyTaskManager Client on CentOS
 Tested with [CentOS 7](https://www.centos.org)
 
-## Preliminaries
+# Preliminaries
 If you're running CentOS on [VirtualBox](http://virtualbox.org), depending on the setup, the system requires 2 network interfaces: one for outbound (NAT) communication and one for communication with the host. The first network interface, enp0s3, is enabled by default, but enp0s8 is not.  Let's enable enp0s8.
 
 ```bash
