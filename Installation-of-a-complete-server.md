@@ -6,7 +6,7 @@ This page explains how to setup a production server. This includes both PyTaskMa
  4. Getting certificates
  5. Installing Apache2 (or another webserver that can proxy requests)
 
-The following steps assume debian (stretch) or ubuntu (16.04) and need to be run with `sudo` or as `root`!
+The following steps assume debian (stretch) or ubuntu (16.04) and need to be run with `sudo` or as `root`! Also, don't forget to replace `distributedlearning.ai` with the domain you're using ;-).
 
 # Preparing the installation directory and installing PyTaskManager
 
