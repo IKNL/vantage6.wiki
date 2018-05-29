@@ -2,7 +2,7 @@
 
 ## Installation
 Installation of the software is detailed in separate pages: 
-* [[Installation of a complete server]] (this includes the PyTaskManager software and setting up a Docker registry)
+* [[Installation of a complete production server]] (this includes the PyTaskManager software and setting up a Docker registry)
 * [[Installation of the Client (CentOS)]]
 * [[Installation of the Client (debian)]]
 * [[Installation of the Client (Windows)]]
