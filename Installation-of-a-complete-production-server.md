@@ -19,7 +19,7 @@ mkdir -p /opt/distributedlearning.ai/docker-registry/data
 
 # Download the PyTaskManager (ptm) server software
 cd /opt/distributedlearning.ai
-git clone https://github.com/mellesies/pytaskmanager.git
+git clone https://github.com/IKNL/pytaskmanager.git
 cd /opt/distributedlearning.ai/pytaskmanager
 git checkout master
 
