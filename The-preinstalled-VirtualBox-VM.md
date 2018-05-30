@@ -1,6 +1,6 @@
 The following steps assume you have VirtualBox installed. If not, get it from https://www.virtualbox.org/wiki/Downloads.
 
-Download the VM from https://distributedlearning.ai/pytaskmanager.ova.
+Download the VM from https://distributedlearning.ai/pytaskmanager.ova and import it into VirtualBox.
 The image is prepared with the following credentials:
 * root: toor
 * ptm: password
