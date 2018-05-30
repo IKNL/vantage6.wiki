@@ -1,8 +1,8 @@
 # Introduction
 This page helps you setup a local server for testing. Installing the software encompasses the following steps:
- 1. Downloading and installing the PyTaskManager python3 package
- 2. Installing the docker runtime environment
- 3. Setting up the registry
+ 1. Installing the docker runtime environment
+ 2. Setting up the registry
+ 3. Downloading and installing the PyTaskManager python3 package
 
 There are several ways to go about this:
  1. Using a Virtual Machine (VM)
