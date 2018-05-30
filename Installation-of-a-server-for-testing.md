@@ -8,33 +8,33 @@ There are several ways to go about this:
  1. Using a Virtual Machine (VM)
  2. Installing the software on a physical machine
 
-If you don't feel like going through the entire setup process, you can download a VirtualBox VM prepared by us.
+*If you don't feel like going through the entire setup process, you can download a VirtualBox VM prepared by us.*
 
-# Install a virtual machine using VirtualBox
-This step is optional, but if you want to do some testing it might be useful to install the software in a virtual machine (VM). It requires a little know-how on installing linux.
+# Installing a virtual machine using VirtualBox
+This step is optional, but if you want to do some testing it might be useful to install the software in a virtual machine (VM). It does require a little know-how on installing linux.
 
 First download and install VirtualBox from https://www.virtualbox.org/wiki/Downloads. Then select which path to follow: 
 1. Importing a pre-installed VM with the server, node and registry software
 2. A clean/custom installation
 
-## Option 1: importing a pre-installed VM
+## Using the pre-installed VM
 See [[The preinstalled VirtualBox VM]]
 
-## Option 2: clean/custom install
-### Optional step: setup a Virtual Machine
-See [[Setting up a Virtual Machine]]
+## Clean/custom installation
+See [[Setting up a Virtual Machine]] and then continue with the installation of Docker CE and PyTaskmanager as detailed below.
 
-### Step 1: Installing Docker CE on debian or Ubuntu
+# Doing a clean/custom install
+Please note that the following steps assume debian (9.4 Stretch) or Ubuntu (16.04) which you will have if you installed a VM explained in the optional step above. 
+
+## Step 1: Installing Docker CE on debian or Ubuntu
 For debian see [[Installing Docker CE (debian)]]
 For Ubuntu see [[Installing Docker CE (ubuntu)]]
 
-### Step 2: setting up an unsecured (local) registry
+## Step 2: setting up an unsecured (local) registry
 See [[Setting up an unsecured registry]]
 
-### Step 3: installing PyTaskManager
+## Step 3: installing PyTaskManager
 PyTaskManager is installed/distributed as a Python3 package. This package contains the executable for both the server and the node. If you're using a VM as explained above, login using SSH and continue the installation. Otherwise make sure that your user is in the `docker` group and can run docker.
-
-Please note that the following steps assume debian (9.4 Stretch) or Ubuntu (16.04) which you will have if you installed a VM explained in the optional step above. 
 
 ```bash
 git clone https://github.com/IKNL/pytaskmanager.git
