@@ -1,3 +1,4 @@
+
 ```bash
 # Start the registry and make sure it's started when Docker's started
 docker run -d -p 5001:5000 --restart=always --name registry registry:2

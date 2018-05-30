@@ -1,10 +1,14 @@
 # Introduction
-This page explains how to setup a local server for testing. The infrastructure requires both PyTaskManager and an (unsecured) docker registry and encompasses the following steps:
- 1. Installing the docker runtime environment
- 2. Setting up the registry
- 3. Downloading and installing the PyTaskManager python3 package
+This page helps you setup a local server for testing. Installing the software encompasses the following steps:
+ 1. Downloading and installing the PyTaskManager python3 package
+ 2. Installing the docker runtime environment
+ 3. Setting up the registry
 
-The following steps assume debian (stretch) or ubuntu (16.04) and need to be run with `sudo` or as `root`! Also, don't forget to replace `distributedlearning.ai` with the domain you're using ;-).
+There are several ways to go about this:
+ 1. Using a Virtual Machine (VM)
+ 2. Installing the software on a physical machine
+
+If you don't feel like going through the entire setup process, you can download a VirtualBox VM prepared by us.
 
 # Install a virtual machine using VirtualBox
 This step is optional, but if you want to do some testing it might be useful to install the software in a virtual machine (VM). It requires a little know-how on installing linux.
@@ -17,6 +21,9 @@ First download and install VirtualBox from https://www.virtualbox.org/wiki/Downl
 See [[The preinstalled VirtualBox VM]]
 
 ## Option 2: clean/custom install
+### Optional step: setup a Virtual Machine
+See [[Setting up a Virtual Machine]]
+
 ### Step 1: Installing Docker CE on debian or Ubuntu
 For debian see [[Installing Docker CE (debian)]]
 For Ubuntu see [[Installing Docker CE (ubuntu)]]
@@ -25,7 +32,10 @@ For Ubuntu see [[Installing Docker CE (ubuntu)]]
 See [[Setting up an unsecured registry]]
 
 ### Step 3: installing PyTaskManager
-PyTaskManager is installed/distributed as a Python3 package. This package contains the executable for both the server and the node. Log in to the VM using SSH, continue the installation:
+PyTaskManager is installed/distributed as a Python3 package. This package contains the executable for both the server and the node. If you're using a VM as explained above, login using SSH and continue the installation. Otherwise make sure that your user is in the `docker` group and can run docker.
+
+Please note that the following steps assume debian (9.4 Stretch) or Ubuntu (16.04) which you will have if you installed a VM explained in the optional step above. 
+
 ```bash
 git clone https://github.com/IKNL/pytaskmanager.git
 cd pytaskmanager
