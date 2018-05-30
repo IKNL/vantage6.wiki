@@ -26,14 +26,14 @@ See [[Setting up a Virtual Machine]] and then continue with the installation of 
 # Doing a clean/custom install
 Please note that the following steps assume debian (9.4 Stretch) or Ubuntu (16.04) which you will have if you installed a VM explained in the optional step above. 
 
-## Step 1: Installing Docker CE on debian or Ubuntu
+### Step 1: Installing Docker CE on debian or Ubuntu
 For debian see [[Installing Docker CE (debian)]]
 For Ubuntu see [[Installing Docker CE (ubuntu)]]
 
-## Step 2: setting up an unsecured (local) registry
+### Step 2: setting up an unsecured (local) registry
 See [[Setting up an unsecured registry]]
 
-## Step 3: installing PyTaskManager
+### Step 3: installing PyTaskManager
 PyTaskManager is installed/distributed as a Python3 package. This package contains the executable for both the server and the node. If you're using a VM as explained above, login using SSH and continue the installation. Otherwise make sure that your user is in the `docker` group and can run docker.
 
 ```bash
@@ -51,7 +51,7 @@ sudo ptm server start
 
 Running the server for the first time will have created the configuration file `/etc/xdg/pytaskmanager/server/default.yaml`. The defaults should be appropriate for running locally. The server can be stopped using Ctrl-C.
 
-### Step 5: Configuring the node
+### Step 4: Configuring the node
 The Node software connects to the (local) data source and executes the computation requests that researchers create. Create the file `~/.config/pytaskmanager/client/default.yaml` with the following contents:
 ```yaml
 application:
