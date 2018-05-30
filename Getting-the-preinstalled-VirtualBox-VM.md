@@ -1,0 +1,1 @@
+The following steps assume you have VirtualBox installed.
