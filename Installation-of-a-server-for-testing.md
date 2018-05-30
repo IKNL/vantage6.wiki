@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 This page helps you setup a local server for testing. Installing the software encompasses the following steps:
  1. Installing the docker runtime environment
  2. Setting up the registry
@@ -10,7 +10,7 @@ There are several ways to go about this:
 
 *If you don't feel like going through the entire setup process, you can download a VirtualBox VM prepared by us.*
 
-# Optional: Installing a virtual machine using VirtualBox
+## Optional: Installing a virtual machine using VirtualBox
 This step is optional, but if you want to do some testing it might be useful to install the software in a virtual machine (VM). It does require a little know-how on installing linux.
 
 First download and install VirtualBox from https://www.virtualbox.org/wiki/Downloads. Then select which path to follow: 
