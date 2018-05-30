@@ -17,10 +17,10 @@ First download and install VirtualBox from https://www.virtualbox.org/wiki/Downl
 1. Importing a pre-installed VM with the server, node and registry software
 2. A clean/custom installation
 
-## Using the pre-installed VM
+### Using the pre-installed VM
 See [[The preinstalled VirtualBox VM]]
 
-## Clean/custom installation
+### Clean/custom installation
 See [[Setting up a Virtual Machine]] and then continue with the installation of Docker CE and PyTaskmanager as detailed below.
 
 # Doing a clean/custom install
