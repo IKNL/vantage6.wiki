@@ -7,6 +7,3 @@ Installation of the software is detailed in separate pages:
 * [[Installation of the Client (CentOS)]]
 * [[Installation of the Client (debian)]]
 * [[Installation of the Client (Windows)]]
-
-## General outline
-- TODO: Write a general description of how the software works.
