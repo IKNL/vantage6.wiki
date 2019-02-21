@@ -9,7 +9,7 @@ If you only want to run a Node, then you'll only need to make sure you can run t
 Installation of the software is detailed in separate pages:
 
 * Prerequisites
-  * [[Installation of a VirtualBox VM]]
+  * [[Installation of a VirtualBox VM]] (optional)
   * [[Installation of Docker]]
 * [[Installation of ppDLI Python package]]
 * [[Setting up the node]]
