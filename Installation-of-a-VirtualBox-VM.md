@@ -5,7 +5,7 @@
 * Download the installation image from _one_ of the following sources:
   * Ubuntu: [Ubuntu Server 18](https://www.ubuntu.com/download/server)
   * debian: [debian server 9](https://www.debian.org/CD/http-ftp/#stable)
-  * CentOS: [...](...)
+  * CentOS: [CentOS 7](https://www.centos.org/download/)
 
 ## Install VirtualBox
 Installing VirtualBox is fairly straightforward. However, to prepare for the following step, we need to create a host-only network.
