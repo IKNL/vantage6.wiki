@@ -11,7 +11,7 @@ Installation of the software is detailed in separate pages:
 * Prerequisites
   * [[Installation of a VirtualBox VM]] _(optional)_
   * [[Installation of Docker]]
-  * [[Installation a private Docker registry]]
+  * [[Installation of an unsecured, private Docker registry]]
 * [[Installation of the ppDLI Python package]]
 * [[Setting up the node]]
 * [[Setting up the server]]
