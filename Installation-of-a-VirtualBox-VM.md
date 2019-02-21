@@ -28,3 +28,15 @@ Downloading Docker images eats up disk space fast. Therefore it is recommended t
 Load the `.iso` you downloaded earlier into the virtual DVD-drive and boot the machine. 
 * It is recommended to enable/install `sshd` for easy access and for uploading files using `scp` to the VM. 
 * Installing a graphical desktop environment is *not* necessary. 
+
+## Post-installation steps
+
+### CentOS
+
+On CentOS the second ethernet adapter is not enabled by default. It can be enabled using the following commands:
+
+```bash
+# Enable enp0s8 on boot
+sudo sed -i -e 's/BOOT=no/BOOT=yes/g' /etc/sysconfig/network-scripts/ifcfg-enp0s8
+sudo ifup enp0s8
+```
