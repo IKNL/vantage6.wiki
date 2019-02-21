@@ -1,16 +1,16 @@
 # Welcome to the ppDLI wiki!
 
+This Wiki is here to help you installing the ppDLI software. The software is essentially platform independent and can be installed on macOS, linux and Windows. It is also possible to run the software in a virtual machine.
+
+If you only want to run a Node, then you'll only need to make sure you can run the `docker` command and install the Python package. Should you want to run the server locally, then you'll additionally have to choose between using Docker Hub or running your own, private Docker registry.
+
+
 ## Installation
 Installation of the software is detailed in separate pages:
 
 * Prerequisites
   * [[Installation of a VirtualBox VM]]
-* Installation of the server
-  * [[Installation of the server (debian & ubuntu)]]
-  * [[Installation of the server (Windows)]]
-  * [[Installation of the server (CentOS)]]
-* Installation of the node
-  * [[Installation of the node (debian & ubuntu)]]
-  * [[Installation of the node (Windows)]]
-  * [[Installation of the node (CentOS)]]
-* [[Installation of the software for development]]
+  * [[Installation of Docker]]
+* [[Installation of ppDLI Python package]]
+* [[Setting up the node]]
+* [[Setting up the server]]
