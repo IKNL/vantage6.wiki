@@ -1,6 +1,8 @@
 # Setting up the server
 
-It is assumed that Docker and the ppDLI Python package have been successfully installed. If not, have a look at previous steps described in [[Installation of Docker]] and [[Installation of the ppDLI Python package]].
+It is assumed that the ppDLI Python package has been successfully installed. If not, have a look at previous steps described in [[Installation of the ppDLI Python package]].
+
+Note that having Docker installed is not strictly necessary to run the server. However, it is needed if you want to run a private registry on the same machine. See [[Installation of Docker]] for details.
 
 ## Configuring the server
 In order to locate the server's (default) configuration file, the following command can be used:
@@ -133,4 +135,3 @@ source ~/venv/ppDLI/bin/activate
 # Install iPython
 pip install ipython
 ```
-
