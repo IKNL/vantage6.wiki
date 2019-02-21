@@ -4,8 +4,10 @@
 * Download VirtualBox from https://www.virtualbox.org
 * Download the installation image from _one_ of the following sources:
   * Ubuntu: [Ubuntu Server 18](https://www.ubuntu.com/download/server)
-  * debian: [debian server 9](https://www.debian.org/CD/http-ftp/#stable)
+  * Debian: [Debian 10](https://www.debian.org/devel/debian-installer/)
   * CentOS: [CentOS 7](https://www.centos.org/download/)
+
+Please note that the ppDLI software requires Python ≥ **3.6**. The current release of Debian stable (9, stretch) only supports Python **3.5** out of the box and is therefore **not** recommended.
 
 ## Install VirtualBox
 Installing VirtualBox is fairly straightforward. However, to prepare for the following step, we need to create a host-only network.
