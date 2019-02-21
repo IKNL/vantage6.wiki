@@ -36,7 +36,7 @@ docker run hello-world
 Ubuntu 18 comes with a repository that includes Docker. Installing should be as easy as running the following steps:
 
 ```bash
-# Install docker (run as regular user with sudo powers)
+# Install Docker (run as regular user with sudo powers)
 sudo apt install docker.io
 sudo addgroup docker
 sudo addgroup $(whoami) docker
@@ -44,4 +44,17 @@ sudo addgroup $(whoami) docker
 
 
 ## CentOS
-[to be written]
+```bash
+# Run as regular user with sudo powers
+# Install prerequisites and the repository with rpm files
+sudo yum install -y yum-utils device-mapper-persistent-data lvm2
+sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+
+# Install Docker
+sudo yum install -y docker-ce
+sudo systemctl enable docker.service
+sudo systemctl start docker.service
+
+# Make sure our current user can run docker
+sudo usermod -aG docker $(whoami)
+```
