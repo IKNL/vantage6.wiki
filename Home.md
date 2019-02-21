@@ -17,3 +17,4 @@ Installation of the software is detailed in separate pages:
 * [[Setting up the server]]
 
 ## Usage
+Usage of the infrastructure is described elsewhere. See [distributedlearning.readme.io](https://distributedlearning.readme.io).
